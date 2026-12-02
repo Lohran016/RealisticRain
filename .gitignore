@@ -1,0 +1,28 @@
+# Build output
+/build/
+/out/
+/dist/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+!external/**/*.dll
+
+# IDE
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Third-party packages placed here for study only (never committed)
+
+
+# Test/analysis artefacts that are regenerated (evidence that is kept lives in docs/evidence)
+/tools/out/
+/captures/
